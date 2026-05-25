@@ -1,0 +1,26 @@
+# ⚙ Requirements
+
+To run this project, you need:
+
+- Oracle Live SQL or any SQL environment
+- Basic understanding of SQL queries
+- GitHub account for project hosting
+
+---
+
+# 💻 Software / Tools Used
+
+- SQL
+- Oracle Live SQL
+- GitHub
+
+---
+
+# 📌 SQL Features Used
+
+- Aggregate Functions
+- Filtering
+- Sorting
+- GROUP BY
+- HAVING Clause
+- Data Analysis Queries
